@@ -1,5 +1,5 @@
 window.CC_INSTRUMENTS = {
-  "lastUpdated": "October 1, 2026",
+  "lastUpdated": "December 1, 2026",
   "method": [
     "A statute that names coercive control does not finish the work.",
     "The hard part is showing the pattern in a longitudinal record.",
